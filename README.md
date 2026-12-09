@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./coding-banner.gif" width="100%" alt="Developer coding at a dual-monitor desk" />
+  <img src="./coding-banner.gif" width="100%" alt="Animated banner of a developer coding at a dual-monitor desk" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Ayush Agarwal</h1>
@@ -9,23 +9,23 @@
 </p>
 
 <p align="center">
-  <a href="mailto:ayush.techmail@gmail.com">Email</a> ·
+  <a href="mailto:ayush.techmail@gmail.com">ayush.techmail@gmail.com</a> ·
+  <a href="https://www.linkedin.com/in/ayush-agarwal-130153220/">LinkedIn</a> ·
+  <a href="https://x.com/Ayusha_ai">X</a> ·
   <a href="https://github.com/ayushagarwal13?tab=repositories">Repositories</a>
 </p>
-
-<!-- Add your LinkedIn and YouTube links to the contact row when you have the URLs. -->
 
 ## 👨‍💻 About Me
 
 I'm a **System Engineer at Tata Consultancy Services** with **2+ years of software engineering experience**, working on **TCS BaNCS**. I build AI tools that make data easier to access and reduce repetitive work.
 
-My current focus is **LLM integration, agentic workflows, and conversational AI**. I’m particularly interested in measuring where an LLM improves the result and where Python can handle a request faster.
+My current focus is **LLM integration, retrieval-augmented generation (RAG), agentic workflows, and conversational AI**. I use correctness, latency, and token usage to evaluate the workflows I build.
 
 ## ⭐ Featured Projects
 
 ### QueryMind AI · Text-to-SQL Agent
 
-A text-to-SQL agent that turns questions like *“Rank cities by revenue in 2024”* into read-only PostgreSQL queries and returns the results as tables. QueryMind uses the database schema to ground its queries, validates SQL before execution, and uses deterministic Python logic for supported query patterns.
+QueryMind AI turns questions like *“Rank cities by revenue in 2024”* into read-only PostgreSQL queries and returns the results as tables. It uses the database schema to ground queries, validates SQL before execution, and handles supported query patterns with deterministic Python logic.
 
 **Stack** · Python, FastAPI, PostgreSQL, Pydantic, NVIDIA API
 
@@ -36,15 +36,15 @@ A text-to-SQL agent that turns questions like *“Rank cities by revenue in 2024
 | Median latency for the revenue-ranking query | 1,576 ms | 81 ms |
 | Results matching independent PostgreSQL references | 10/10 | 10/10 |
 
-The benchmark covered two query patterns with five warm runs per pattern in each configuration. The backend passed **296 automated tests**.
+The benchmark covered two query patterns, with five warm runs per pattern in each configuration. The backend passed **296 automated tests**.
 
-<!-- Add the QueryMind AI repository, demo, or benchmark report link here. -->
+<!-- Add your QueryMind AI repository and live demo URLs here. -->
 
-### Rasa Conversational AI Project
+### Rasa · Conversational AI Project
 
 A conversational AI project built with **Rasa and Python**.
 
-<!-- Replace the heading with the project's actual name. Add the user problem it solves, one conversation it supports, and the repository link. -->
+<!-- Add the chatbot's name, what users can do with it, and its repository URL here. -->
 
 ## 🏅 Latest Credentials
 
@@ -53,7 +53,7 @@ A conversational AI project built with **Rasa and Python**.
 | **AI Agent Fundamentals** | Databricks |
 | **Agentic AI Foundations** | Oracle University |
 
-<!-- Turn each credential name into a link to its verification page. -->
+<!-- Link each credential name to its verification page. -->
 
 ## 🛠️ Technical Stack
 
@@ -81,10 +81,9 @@ A conversational AI project built with **Rasa and Python**.
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ayushagarwal13&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="Ayush's GitHub statistics" />
-  <img height="165" src="https://streak-stats.demolab.com?user=ayushagarwal13&amp;theme=tokyonight&amp;hide_border=true" alt="Ayush's GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=ayushagarwal13&amp;theme=tokyonight&amp;hide_border=true" alt="Ayush's GitHub contribution streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushagarwal13&amp;theme=tokyo-night&amp;hide_border=true" alt="Ayush's GitHub contribution activity graph" />
+  <a href="https://github.com/ayushagarwal13#contributions">View my GitHub contributions</a>
 </p>
