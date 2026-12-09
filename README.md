@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./ai-banner.png" width="100%" alt="Glowing circuitry connecting a terminal, a database, and chat bubbles" />
+  <img src="./coding-banner.gif" width="100%" alt="Developer coding at a dual-monitor desk" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Ayush Agarwal</h1>
