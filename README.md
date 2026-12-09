@@ -8,11 +8,13 @@
   <strong>AI Engineer · Generative AI · Text-to-SQL · Conversational AI</strong>
 </p>
 
+<h3 align="center">Contact Me</h3>
+
 <p align="center">
-  <a href="mailto:ayush.techmail@gmail.com">ayush.techmail@gmail.com</a> ·
-  <a href="https://www.linkedin.com/in/ayush-agarwal-130153220/">LinkedIn</a> ·
-  <a href="https://x.com/Ayusha_ai">X</a> ·
-  <a href="https://github.com/ayushagarwal13?tab=repositories">Repositories</a>
+  <a href="mailto:ayush.techmail@gmail.com"><img src="https://img.shields.io/badge/-%20-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" height="32" alt="Email Ayush at ayush.techmail@gmail.com" /></a>
+  <a href="https://www.linkedin.com/in/ayush-agarwal-130153220/"><img src="https://skillicons.dev/icons?i=linkedin" height="32" alt="LinkedIn" /></a>
+  <a href="https://x.com/Ayusha_ai"><img src="https://img.shields.io/badge/-%20-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" height="32" alt="X" /></a>
+  <a href="https://github.com/ayushagarwal13?tab=repositories"><img src="https://skillicons.dev/icons?i=github" height="32" alt="GitHub repositories" /></a>
 </p>
 
 ## 👨‍💻 About Me
@@ -46,12 +48,16 @@ A conversational AI project built with **Rasa and Python**.
 
 <!-- Add the chatbot's name, what users can do with it, and its repository URL here. -->
 
-## 🏅 Latest Credentials
+## 🏅 Certifications & Credentials
 
 | Credential | Issuer |
 | :--- | :--- |
 | **AI Agent Fundamentals** | Databricks |
 | **Agentic AI Foundations** | Oracle University |
+| **Build with Gemini** | Google |
+| **ROCm Certified Associate** | AMD |
+| **Solution Architect** | Anthropic |
+| **ChatGPT** | OpenAI |
 
 <!-- Link each credential name to its verification page. -->
 
